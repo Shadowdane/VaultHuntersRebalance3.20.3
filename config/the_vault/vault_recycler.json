@@ -1,0 +1,240 @@
+{
+    "processingTickTime": 20,
+    "additionalOutputRarityChances": {
+        "SCRAPPY": 0.01,
+        "COMMON": 0.1,
+        "RARE": 0.2,
+        "EPIC": 0.4,
+        "OMEGA": 0.8
+    },
+    "recyclingOutput": {
+        "the_vault:inscription": {
+            "mainOutput": {
+                "chance": 1.0,
+                "stack": {
+                    "item": "the_vault:inscription_piece"
+                },
+                "minCount": 4,
+                "maxCount": 8
+            },
+            "extraOutput1": {
+                "conditionalOutputs": {},
+                "chance": 0.0,
+                "stack": {
+                    "item": "minecraft:air"
+                },
+                "minCount": 1,
+                "maxCount": 1
+            },
+            "extraOutput2": {
+                "conditionalOutputs": {},
+                "chance": 0.0,
+                "stack": {
+                    "item": "minecraft:air"
+                },
+                "minCount": 1,
+                "maxCount": 1
+            }
+        },
+        "the_vault:vault_god_charm": {
+            "mainOutput": {
+                "chance": 1.0,
+                "stack": {
+                    "item": "the_vault:vault_scrap"
+                },
+                "minCount": 9,
+                "maxCount": 20
+            },
+            "extraOutput1": {
+                "conditionalOutputs": {},
+                "chance": 0.0,
+                "stack": {
+                    "item": "minecraft:netherite_scrap"
+                },
+                "minCount": 1,
+                "maxCount": 1
+            },
+            "extraOutput2": {
+                "conditionalOutputs": {},
+                "chance": 0.0,
+                "stack": {
+                    "item": "the_vault:faceted_focus"
+                },
+                "minCount": 1,
+                "maxCount": 1
+            }
+        },
+        "the_vault:jewel": {
+            "mainOutput": {
+                "chance": 1.0,
+                "stack": {
+                    "item": "the_vault:silver_scrap"
+                },
+                "minCount": 6,
+                "maxCount": 10
+            },
+            "extraOutput1": {
+                "conditionalOutputs": {},
+                "chance": 0.45,
+                "stack": {
+                    "item": "the_vault:gemstone"
+                },
+                "minCount": 1,
+                "maxCount": 1
+            },
+            "extraOutput2": {
+                "conditionalOutputs": {},
+                "chance": 1.0,
+                "stack": {
+                    "item": "minecraft:air"
+                },
+                "minCount": 0,
+                "maxCount": 0
+            }
+        },
+        "the_vault:trinket": {
+            "mainOutput": {
+                "chance": 1.0,
+                "stack": {
+                    "item": "the_vault:trinket_scrap"
+                },
+                "minCount": 1,
+                "maxCount": 1
+            },
+            "extraOutput1": {
+                "conditionalOutputs": {},
+                "chance": 0.0,
+                "stack": {
+                    "item": "minecraft:air"
+                },
+                "minCount": 1,
+                "maxCount": 3
+            },
+            "extraOutput2": {
+                "conditionalOutputs": {},
+                "chance": 0.0,
+                "stack": {
+                    "item": "minecraft:air"
+                },
+                "minCount": 1,
+                "maxCount": 1
+            }
+        },
+        "the_vault:magnet": {
+            "mainOutput": {
+                "chance": 1.0,
+                "stack": {
+                    "item": "the_vault:vault_scrap"
+                },
+                "minCount": 9,
+                "maxCount": 18
+            },
+            "extraOutput1": {
+                "conditionalOutputs": {},
+                "chance": 0.45,
+                "stack": {
+                    "item": "minecraft:netherite_scrap"
+                },
+                "minCount": 1,
+                "maxCount": 2
+            },
+            "extraOutput2": {
+                "conditionalOutputs": {},
+                "chance": 0.45,
+                "stack": {
+                    "item": "the_vault:faceted_focus"
+                },
+                "minCount": 1,
+                "maxCount": 1
+            }
+        },
+        "the_vault:void_stone": {
+            "mainOutput": {
+                "chance": 1.0,
+                "stack": {
+                    "item": "the_vault:vault_scrap"
+                },
+                "minCount": 9,
+                "maxCount": 15
+            },
+            "extraOutput1": {
+                "conditionalOutputs": {},
+                "chance": 0.4,
+                "stack": {
+                    "item": "minecraft:netherite_scrap"
+                },
+                "minCount": 1,
+                "maxCount": 2
+            },
+            "extraOutput2": {
+                "conditionalOutputs": {},
+                "chance": 0.0,
+                "stack": {
+                    "item": "the_vault:faceted_focus"
+                },
+                "minCount": 1,
+                "maxCount": 1
+            }
+        },
+        "the_vault:gear": {
+            "mainOutput": {
+                "chance": 1.0,
+                "stack": {
+                    "item": "the_vault:vault_scrap"
+                },
+                "minCount": 9,
+                "maxCount": 22
+            },
+            "extraOutput1": {
+                "conditionalOutputs": [
+                    [
+                        {
+                            "rarity": null,
+                            "isCrafted": null,
+                            "isLegendary": true
+                        },
+                        {
+                            "chance": 1.0,
+                            "stack": {
+                                "item": "the_vault:faceted_focus"
+                            },
+                            "minCount": 1,
+                            "maxCount": 1
+                        }
+                    ]
+                ],
+                "chance": 0.5,
+                "stack": {
+                    "item": "minecraft:netherite_scrap"
+                },
+                "minCount": 1,
+                "maxCount": 2
+            },
+            "extraOutput2": {
+                "conditionalOutputs": [
+                    [
+                        {
+                            "rarity": "OMEGA",
+                            "isCrafted": false,
+                            "isLegendary": null
+                        },
+                        {
+                            "chance": 0.40,
+                            "stack": {
+                                "item": "the_vault:adaptive_focus"
+                            },
+                            "minCount": 1,
+                            "maxCount": 1
+                        }
+                    ]
+                ],
+                "chance": 0.45,
+                "stack": {
+                    "item": "the_vault:faceted_focus"
+                },
+                "minCount": 1,
+                "maxCount": 1
+            }
+        }
+    }
+}
